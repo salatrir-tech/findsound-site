@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://findsound.xyz/sitemap.xml

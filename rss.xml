@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>FindSound</title>
+<link>https://findsound.xyz/</link>
+<description>Evidence-based explainers on nutrition, blood sugar and everyday metabolic health.</description>
+<language>en</language>
+<item>
+<title>How loud is too loud: the numbers behind safe listening</title>
+<link>https://findsound.xyz/how-loud-is-too-loud.html</link>
+<guid>https://findsound.xyz/how-loud-is-too-loud.html</guid>
+<pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+<description>The WHO puts safe listening at 80 decibels for 40 hours a week, and 90 decibels for four. What those numbers mean and where the risk comes from.</description>
+</item>
+<item>
+<title>What the NRR number on ear defenders actually promises</title>
+<link>https://findsound.xyz/nrr-ear-defenders.html</link>
+<guid>https://findsound.xyz/nrr-ear-defenders.html</guid>
+<pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+<description>The Noise Reduction Rating is a laboratory number, and the US safety regulator tells you to discount it before you rely on it.</description>
+</item>
+</channel></rss>
