@@ -1,0 +1,53 @@
+# Pages CMS configuration for findsound-site
+media:
+  input: assets
+  output: /assets
+content:
+  - name: articles
+    label: Articles
+    type: collection
+    path: "."
+    format: "raw"
+    filename:
+      template: "{fields.slug}.html"
+    view:
+      fields: [slug]
+    fields:
+      - name: slug
+        label: File name (no .html)
+        type: string
+        required: true
+      - name: body
+        label: Page HTML
+        type: code
+        options:
+          language: html
+        default: |
+          <!doctype html>
+          <html lang="en">
+          <head>
+          <meta charset="utf-8">
+          <meta name="viewport" content="width=device-width,initial-scale=1">
+          <title>Article title - Findsound</title>
+          <meta name="description" content="One line summary of the article.">
+          <link rel="canonical" href="https://findsound.xyz/">
+          <link rel="stylesheet" href="style.css">
+          <link rel="alternate" type="application/rss+xml" title="FindSound" href="rss.xml">
+          </head>
+          <body>
+          <header class="site"><div class="wrap">
+          <a class="logo" href="/">Find<span>Sound</span></a>
+          <nav><a href="/">Articles</a><a href="about.html">About</a><a href="rss.xml">RSS</a></nav>
+          </div></header>
+          <main class="wrap">
+          <h1>Article title</h1>
+          <p class="lede">One line summary of the article.</p>
+          <p>Write the article here. Paragraphs go in &lt;p&gt; tags.</p>
+          </main>
+          <footer class="site"><div class="wrap">
+          <p>FindSound publishes general information about acoustics and hearing conservation, not medical advice. <a href="about.html">How we write and what we cite</a>.</p>
+          <p>Some links are AliExpress affiliate links: we may earn a commission, at no extra cost to you.</p>
+          <p><a href="https://app.pagescms.org" rel="nofollow" style="opacity:.55;font-size:.85em">Admin</a></p>
+          </div></footer>
+          </body>
+          </html>
