@@ -34,3 +34,5 @@ footer.site a{color:var(--muted)}
 .list h2{font-size:20px;margin:0 0 6px}
 .list p{margin:0;color:var(--muted);font-size:15px}
 @media(max-width:560px){h1{font-size:27px}body{font-size:16px}}
+
+.logo::before{content:"";display:inline-block;width:26px;height:26px;margin-right:.5rem;vertical-align:-6px;background:url(/logo.svg) no-repeat center/contain}
