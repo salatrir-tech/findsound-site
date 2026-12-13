@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40" role="img" aria-label="FindSound">
+  <rect x="1.5" y="1.5" width="37" height="37" rx="10" fill="#0f766e"/>
+  <g fill="#ffffff">
+    <rect x="10" y="16" width="3.2" height="8" rx="1.6"/>
+    <rect x="15.6" y="11" width="3.2" height="18" rx="1.6"/>
+    <rect x="21.2" y="6.5" width="3.2" height="27" rx="1.6"/>
+    <rect x="26.8" y="13" width="3.2" height="14" rx="1.6"/>
+  </g>
+</svg>
